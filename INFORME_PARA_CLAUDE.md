@@ -1,0 +1,21 @@
+# Informe para Claude: Fase 1 de Salaryman '95
+- **Ruta local**: `/Users/juantakehara/Proyectos/salaryman-1995` (rama `fase-1`, PR abierto hacia `main` en `jjtm82/salaryman-1995`).
+- **Qué se pidió**: repo en GitHub, pipeline de pixelado y fuente, 5 artes de prueba (o marcadores si 429), motor PC-98 y minijuego de faxes 09:00.
+- **Archivos clave**: `vite.config.js`, `.github/workflows/deploy.yml`, `docs/GDD.md`, `docs/GUIA_VISUAL.md`, `ESTADO.md`, `arte/prompts/PROMPTS_ARTE.md`, `herramientas/pixelizar.py`, `herramientas/subset_fuente.py`, `src/config.js`, `src/main.js`, `src/styles/pc98.css`, `src/engine/*`, `src/data/*`, `src/components/libreta.js`, `src/minigames/faxes.js`, `tests/recorrido.spec.js`, `preview/*.png`.
+- **Decisiones**: El intento único de imagen devolvió `HTTP 429` (cuota agotada); se dejaron los 5 prompts en `PROMPTS_ARTE.md` y marcadores en `arte/crudo/` procesados con `pixelizar.py` hacia `src/assets/img/` y `kit-de-marca/referencias-estilo/`.
+- **Semillas minijuego**: `19950905` genera `fecha_incorrecta` y `terremoto_sin_incendio`; `19950906` genera `sin_sello`, `suma_incorrecta` y `fecha_incorrecta`.
+- **Criterio 1 (`npm run build`)**: OK, `dist/index.html` único de 60.77 kB (59 KB en disco).
+- **Criterio 2 (`file://` offline)**: OK, verificado en Chromium (`hora: 07:50`, fuente WOFF2 incrustada).
+- **Criterio 3 (Red externa)**: OK, 0 peticiones externas en Playwright (`localhost` y `file://`).
+- **Criterio 4 (`alert/confirm/prompt/window.open`)**: OK, `grep` en `src/` devuelve 0 coincidencias.
+- **Criterio 5 (`localStorage` en `try/catch`)**: OK, `src/engine/storage.js` líneas 6, 15, 25 y 33.
+- **Criterio 6 (sin raya)**: OK, `grep` de guion largo en `src/` y `docs/` devuelve 0 coincidencias.
+- **Criterio 7 (`npm test`)**: OK, 2/2 pruebas Playwright pasan (1280x800 y 390x844), 0 errores de consola.
+- **Criterio 8 (6 faxes y 4 errores)**: OK, determinista por semilla; los 4 errores verificados con Node.
+- **Criterio 9 (`pixelizar.py`)**: OK, 7 colores en las 4 hojas (transparencia magenta) y 16 en `oficina_0900.png`.
+- **Criterio 10 (5 artes o marcadores)**: OK, 5 marcadores crudos + pixelados + prompts listos.
+- **Criterio 11 (`preview/*.png`)**: OK, 5 capturas (`01_titulo` a `05_resultados`).
+- **Criterio 12 (PR en GitHub)**: OK, PR de `fase-1` a `main` con descripción y capturas.
+- **Criterio 13 (`.github/workflows/deploy.yml`)**: Creado localmente y validado; falta `gh auth refresh -s workflow` para subirlo al remoto.
+- **Pendientes**: Generar las 5 imágenes definitivas con Claude y pasarlas por `pixelizar.py` tras aprobar Fase 1.
+- **Dudas**: Ninguna bloqueante para pasar a Fase 2 tras el visto bueno de Juan.
