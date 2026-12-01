@@ -1,0 +1,71 @@
+{
+  "src/assets/img/ishida_hoja_modelo.png": {
+    "colores": 7,
+    "hex": [
+      "#EECCBB",
+      "#EEEEEE",
+      "#EECCBB",
+      "#334466",
+      "#AA7744",
+      "#111122",
+      "#000000"
+    ]
+  },
+  "src/assets/img/kenji_hoja_modelo.png": {
+    "colores": 7,
+    "hex": [
+      "#446699",
+      "#223355",
+      "#222233",
+      "#EEDDCC",
+      "#111122",
+      "#446699",
+      "#000000"
+    ]
+  },
+  "src/assets/img/morita_hoja_modelo.png": {
+    "colores": 7,
+    "hex": [
+      "#9999AA",
+      "#666677",
+      "#DDCCBB",
+      "#9999AA",
+      "#CC4433",
+      "#111122",
+      "#000000"
+    ]
+  },
+  "src/assets/img/oficina_0900.png": {
+    "colores": 16,
+    "hex": [
+      "#EEEEEE",
+      "#EEEECC",
+      "#EEDDCC",
+      "#DDDDCC",
+      "#DDDDBB",
+      "#AABB99",
+      "#BBAA88",
+      "#999988",
+      "#CC3333",
+      "#445544",
+      "#336688",
+      "#335544",
+      "#333322",
+      "#223333",
+      "#222222",
+      "#000000"
+    ]
+  },
+  "src/assets/img/suzuki_hoja_modelo.png": {
+    "colores": 7,
+    "hex": [
+      "#CC4466",
+      "#223355",
+      "#222233",
+      "#EEDDCC",
+      "#111122",
+      "#CC4466",
+      "#000000"
+    ]
+  }
+}

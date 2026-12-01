@@ -1,0 +1,17 @@
+{
+  "name": "salaryman-1995",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "python3 herramientas/subset_fuente.py && vite",
+    "build": "python3 herramientas/subset_fuente.py && vite build",
+    "preview": "vite preview",
+    "test": "npx playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "vite": "^6.0.0",
+    "vite-plugin-singlefile": "^2.0.3"
+  }
+}
